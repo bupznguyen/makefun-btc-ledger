@@ -100,4 +100,6 @@ score 620892344722 pBTC, 440 trades, 21.20% drawdown):
 
 Authoritative `grade-local` on the practice window (process driver;
 the server's docker run will differ only in `result_sha256`, not score):
-score 105444... pBTC — see the fight log for the exact figure.
+score **1054375555056 pBTC** (1.0544 BTC), final BTC 1080864236575 pBTC,
+worst drawdown 24506 millionths (2.45%), 3 trades, 0 of 864 decisions
+rejected, L1 regrade reproduced byte for byte.
